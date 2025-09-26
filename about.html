@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Us - My Website</title>
+    <meta charset="UTF-8">
+    <style>
+        body { background-color: #fff0f5; font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        .navbar { background-color: #333; padding: 10px; position: relative; }
+        .navbar button { background-color: #444; color: white; border: none; padding: 10px 15px; font-size: 16px; cursor: pointer; }
+        .navbar button:hover { background-color: #555; }
+        .nav-links { display: none; background-color: #444; border: 2px solid #222; position: absolute; top: 50px; left: 10px; width: 200px; }
+        .nav-links a { display: block; padding: 10px; color: white; text-decoration: none; border-bottom: 1px solid #333; }
+        .nav-links a:hover { background-color: #666; }
+        .box { border: 2px solid #333; padding: 15px; margin: 20px; background-color: #ffffff; }
+        img { border: 2px solid #555; display: block; margin: 10px auto; max-width: 100%; }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <button onclick="toggleMenu()">☰ Menu</button>
+        <div id="menu" class="nav-links">
+            <a href="index.html" onclick="closeMenu()">🏠 Home</a>
+            <a href="about.html" onclick="closeMenu()">ℹ About Us</a>
+            <a href="services.html" onclick="closeMenu()">💼 Services</a>
+            <a href="contact.html" onclick="closeMenu()">📞 Contact Us</a>
+        </div>
+    </div>
+
+    <div class="box">
+        <h1>About Us </h1>
+        <p>We are a creative team of developers and designers who believe in the power of simple web technologies. Our mission is to help learners and beginners create functional projects without needing complex frameworks.</p>
+        <p>By focusing on the fundamentals, we encourage everyone to start small, build strong foundations, and grow into advanced web development step by step.</p>
+    </div>
+
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById("menu");
+            menu.style.display = (menu.style.display === "block") ? "none" : "block";
+        }
+        function closeMenu() {
+            document.getElementById("menu").style.display = "none";
+        }
+    </script>
+</body>
+</html>

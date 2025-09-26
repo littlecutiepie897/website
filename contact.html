@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us - My Website</title>
+    <meta charset="UTF-8">
+    <style>
+        body { background-color: #ffffe0; font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        .navbar { background-color: #333; padding: 10px; position: relative; }
+        .navbar button { background-color: #444; color: white; border: none; padding: 10px 15px; font-size: 16px; cursor: pointer; }
+        .navbar button:hover { background-color: #555; }
+        .nav-links { display: none; background-color: #444; border: 2px solid #222; position: absolute; top: 50px; left: 10px; width: 200px; }
+        .nav-links a { display: block; padding: 10px; color: white; text-decoration: none; border-bottom: 1px solid #333; }
+        .nav-links a:hover { background-color: #666; }
+        .box { border: 2px solid #333; padding: 15px; margin: 20px; background-color: #ffffff; }
+        img { border: 2px solid #555; display: block; margin: 10px auto; max-width: 100%; }
+        ul { border: 2px solid #999; padding: 15px; background-color: #f9f9f9; }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <button onclick="toggleMenu()">☰ Menu</button>
+        <div id="menu" class="nav-links">
+            <a href="index.html" onclick="closeMenu()">🏠 Home</a>
+            <a href="about.html" onclick="closeMenu()">ℹ About Us</a>
+            <a href="services.html" onclick="closeMenu()">💼 Services</a>
+            <a href="contact.html" onclick="closeMenu()">📞 Contact Us</a>
+        </div>
+    </div>
+
+    <div class="box">
+        <h1>Contact Us 📞</h1>
+        <p>We’d love to hear from you! Whether you want to collaborate, ask questions, or just say hello, feel free to reach us through the details below.</p>
+        <ul>
+            <li>Email: example@email.com</li>
+            <li>Phone: +123-456-7890</li>
+            <li>Address: 123 Web Street, Internet City</li>
+        </ul>
+
+        <p>You can also <a href="mailto:example@email.com">send us an email directly</a>.</p>
+    </div>
+
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById("menu");
+            menu.style.display = (menu.style.display === "block") ? "none" : "block";
+        }
+        function closeMenu() {
+            document.getElementById("menu").style.display = "none";
+        }
+    </script>
+</body>
+</html>

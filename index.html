@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home - My Website</title>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            background-color: #f0f8ff;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #333;
+            padding: 10px;
+            position: relative;
+        }
+
+        .navbar button {
+            background-color: #444;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .navbar button:hover {
+            background-color: #555;
+        }
+
+        .nav-links {
+            display: none;
+            background-color: #444;
+            border: 2px solid #222;
+            position: absolute;
+            top: 50px;
+            left: 10px;
+            width: 200px;
+        }
+
+        .nav-links a {
+            display: block;
+            padding: 10px;
+            color: white;
+            text-decoration: none;
+            border-bottom: 1px solid #333;
+        }
+
+        .nav-links a:hover {
+            background-color: #666;
+        }
+
+        .box {
+            border: 2px solid #333;
+            padding: 15px;
+            margin: 20px;
+            background-color: #ffffff;
+        }
+
+        img {
+            border: 2px solid #555;
+            display: block;
+            margin: 10px auto;
+            max-width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Menu -->
+    <div class="navbar">
+        <button onclick="toggleMenu()">☰ Menu</button>
+        <div id="menu" class="nav-links">
+            <a href="index.html">🏠 Home</a>
+            <a href="about.html">ℹ About Us</a>
+            <a href="services.html">💼 Services</a>
+            <a href="contact.html">📞 Contact Us</a>
+        </div>
+    </div>
+
+    <div class="box">
+        <h1>Welcome to Our Website 🏠</h1>
+        <p>We are glad to have you here! This website demonstrates how a simple multi-page website can be built using HTML, CSS, and a bit of JavaScript. Explore the different sections to learn more about us, the services we provide, and how you can reach us.</p>
+        <img src="data:image/jpeg;base64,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" alt="Welcome Image">
+        <p>Our goal is to show how even with basic HTML and CSS, you can create a neat, functional, and professional-looking website.</p>
+    </div>
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById("menu");
+            if (menu.style.display === "block") {
+                menu.style.display = "none";
+            } else {
+                menu.style.display = "block";
+            }
+        }
+    </script>
+</body>
+</html>
